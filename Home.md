@@ -1,1 +1,1 @@
-Welcome to the doot wiki!
+Wiki (work in progress)
