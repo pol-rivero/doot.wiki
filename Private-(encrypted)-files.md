@@ -35,7 +35,7 @@ Anyone who clones the repository will only have access to the non-private files.
 If at some time you want to undo this action, you can re-encrypt the files with `doot crypt lock`.
 
 
-# Important disclaimer
+# ⚠️ Important disclaimer ⚠️
 
 The `doot crypt` functionality relies on [git-crypt](https://www.agwa.name/projects/git-crypt/) internally, which has the following limitations:
 
