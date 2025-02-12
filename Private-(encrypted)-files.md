@@ -8,6 +8,7 @@ The `doot crypt` functionality relies on [git-crypt](https://www.agwa.name/proje
 - Encrypted files are not compressible. A small change to a big encrypted file requires git to store the entire changed file instead of just the diff.
 - Similarly, line-specific git operations won't work, such as line history (`git blame`) or committing only some lines/hunks of the file (`git add --patch`).
 - Of course, once you unlock the repository, your dotfiles are stored locally in plaintext (files are only encrypted when pushing to the remote). If your machine has multiple users, make sure to apply file permissions accordingly.
+- For very small encrypted files (< 25 bytes), sometimes `git diff` doesn't show changes properly.
 
 If your dotfiles repository contains the file `passwords/github.txt`, anyone with read access will know 1. that you have a GitHub password and 2. the length of that password. You should **never** store passwords on your public dotfiles, even if they are encrypted. If your scripts need to use a password, consider reading it from an external file, and store that file in a password manager.
 
@@ -44,7 +45,7 @@ Anyone who clones the repository will only have access to the non-private files.
 
 If at some time you want to undo this action, you can re-encrypt the files with `doot crypt lock`.
 
-## Advanced: use GPG keys
+## Advanced: using GPG keys
 
 > [!WARNING]
 > For a typical dotfiles directory, I recommend using symmetric encryption instead of GPG. Follow these instructions only if your use case requires it.
@@ -53,10 +54,9 @@ If your repository has multiple collaborators that should have access to the pri
 
 1. Run `doot crypt init` to initialize the repository as usual.
 
-1. Acquire the **public keys** of you and your collaborators. Consult the GPG manual for instructions on how to create them.
-
+1. Acquire the **public keys** of you and your collaborators. Consult the GPG manual for instructions on how to create keys, if needed.
 1. From your repository, run `doot crypt add-gpg-user <user_id>`, where `user_id` is a key ID, full fingerprint, email address, or anything else that uniquely identifies a public key to GPG. This will commit some changes to your repository.
 
-1. Make sure to store your **private key** securely, as you will need in order to decrypt the files.
+1. Make sure to store your **private key** securely, as you will need it in order to decrypt the files.
 
 1. To decrypt the files after cloning the repository, make sure your machine has the appropriate private key installed and run `doot crypt unlock` (without additional arguments).
