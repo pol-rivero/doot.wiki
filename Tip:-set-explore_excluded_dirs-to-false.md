@@ -25,7 +25,7 @@ include_files = [
 ]
 ```
 
-This keeps the amount of checked files at a minimum (only the direct descendants of `some-dir` and `some-dir/images`) while achieving the same behavior as the equivalent (slower) default:
+This keeps the amount of checked files at a minimum (only the direct descendants of `some-dir` and `some-dir/images`) while achieving the same behavior as this equivalent (but slower) config:
 
 ```toml
 explore_excluded_dirs = true  #  :(
