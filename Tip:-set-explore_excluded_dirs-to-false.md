@@ -7,7 +7,7 @@ Keep in mind that this only applies when the directory *itself* is ignored. For 
 - `exclude_files = [ '**/node_modules' ]` will skip exploring the contents of all directories named `node_modules`.
 - `exclude_files = [ '**/node_modules/**' ]` will check the *direct* children of the directory, and will ignore (+ skip exploring) each of them, unless they match `include_files`.
 
-### What if I want to skip *most* directories, but I need to include a specific file?
+<h3>What if I want to skip *most* directories, but I need to include a specific file?</h3>
 
 If you want to exclude all the files in `some-dir` except for `some-dir/images/important.png`, do the following:
 
@@ -31,8 +31,8 @@ exclude_files = [ "some-dir" ]
 include_files = [ "some-dir/images/important.png" ]
 ```
 
-### If `explore_excluded_dirs` is so good, why does it default to `false`?
+<h3>If `explore_excluded_dirs` is so good, why does it default to `false`?</h3>
 
 I expect that most users won't have large ignored directories in their dotfiles, and allowing `include_files` to match files inside excluded directories is certainly more intuitive (just look at the difference between the previous 2 configs).
 
-Still, the previous example is a bit contrived and I believe that in 99% of cases it's safe to just set `explore_excluded_dirs` to `true` and forget about it, but default values are powerful, and I wanted you to have read this text and make a conscious decision, knowing the tradeoffs it
+Still, the previous example is a bit contrived and I believe that in 99% of cases it's safe to just set `explore_excluded_dirs` to `true` and forget about it. I just wanted you to have read this text, so you can make a conscious decision while knowing the tradeoffs it implies.
