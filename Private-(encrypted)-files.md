@@ -27,7 +27,7 @@ Please read [git-crypt documentation](https://www.agwa.name/projects/git-crypt/)
 You can also pass the `--crypt` flag to the `doot add` command to automatically append this extension when copying the file.
 
 > [!TIP]
-> The `exclude_files` and `include_files` rules in the config refer to the **filename in the dotfiles directory**, not the name of the installed symlink. Therefore, you must also add the `.doot-crypt` extension in those rules, if needed.
+> The `exclude_files`, `include_files` and `implicit_dot_ignore` configs refer to the **filename in the dotfiles directory**, not the name of the installed symlink. Therefore, you must also add the `.doot-crypt` extension in those rules, if needed.
 
 ### Examples
 All of these files will be encrypted when uploaded to the remote because they contain `.doot-crypt`. For simplicity, these examples assume `implicit_dot=false`.
