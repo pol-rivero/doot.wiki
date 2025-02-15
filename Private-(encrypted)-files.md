@@ -42,9 +42,11 @@ Path (relative to dotfiles repo) | Created symlink
 
 ## Unlocking after cloning the repository
 
-Anyone who clones the repository will only have access to the non-private files. Private files will remain encrypted (and `doot install` won't symlink them) until you unlock them with your key.
+Anyone who clones the repository will only have access to the non-private files. Private files will remain encrypted (and `doot install` won't symlink them) until you unlock them with:
 
-- If you use symmetric encryption, run `doot crypt unlock <key_file>` using the file you exported when setting up the repository for the first time.
+```bash
+doot crypt unlock <key_file> # The key you exported when setting up the repository
+```
 
 If at some time you want to undo this action, you can re-encrypt the files with `doot crypt lock`.
 
