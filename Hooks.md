@@ -12,7 +12,7 @@ The working directory (`$PWD`) of the executed scripts will always be the dotfil
 
 - `doot/hooks/before-bootstrap/*`: After the dotfiles repository has been cloned, before it is installed.
 
-- `doot/hooks/after-bootstrap/*`: After the bootstrap process.
+- `doot/hooks/after-bootstrap/*`: After the bootstrap process. This is a good place to install packages and enable services. 
 
 ## Lifecycles
 
