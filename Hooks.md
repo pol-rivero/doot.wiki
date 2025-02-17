@@ -2,7 +2,7 @@ You can extend the functionality of `doot` by defining custom hooks to be run at
 
 Hooks are shell scripts (or any executable files) located inside `<dotfiles_dir>/doot/hooks/<hook_name>/`. When a given condition is met, all files inside the corresponding hook directory are executed sequentially, *in alphabetical order*. If you need your hooks to run in a specific order, I recommend adding a number prefix (`01.prepare-files.sh`, `02.other-actions.sh`, ...).
 
-## Available hooks:
+## Available hooks
 
 - `doot/hooks/before-update/*`: Before the dotfiles directory is scanned for changes. Affects `install`, `clean` and `bootstrap` commands (see lifecycles below).
 
@@ -12,7 +12,7 @@ Hooks are shell scripts (or any executable files) located inside `<dotfiles_dir>
 
 - `doot/hooks/after-bootstrap/*`: After the bootstrap process.
 
-## Lifecycles:
+## Lifecycles
 
 **Install:**
 
