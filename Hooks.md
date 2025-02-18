@@ -1,8 +1,15 @@
 You can extend the functionality of `doot` by defining custom hooks to be run at different stages of execution.
 
-Hooks are shell scripts (or any executable files) located inside `<dotfiles_dir>/doot/hooks/<hook_name>/`. When a given condition is met, all files inside the corresponding hook directory are executed sequentially, *in alphabetical order*. If you need your hooks to run in a specific order, I recommend adding a number prefix (`01.prepare-files.sh`, `02.other-actions.sh`, ...).
+Hooks are shell scripts (or any executable file) located inside `<dotfiles_dir>/doot/hooks/<hook_name>/`. When a given condition is met, all files inside the corresponding hook directory are executed sequentially, *in alphabetical order*. If you need your hooks to run in a specific order, I recommend adding a number prefix (`01.prepare-files.sh`, `02.other-actions.sh`, ...).
 
-The working directory (`$PWD`) of the executed scripts will always be the dotfiles repository, regardless of where the `doot` command was executed from.
+A hook can abort the execution by returning a non-zero exit code. The other files in the hook directory will not be executed, and `doot` will exit immediately. 
+
+> [!TIP]
+> The working directory (`$PWD`) of the executed scripts will always be the dotfiles repository, regardless of where the `doot` command was executed from.
+
+> [!WARNING]
+> If your hooks are shell scripts, make sure to add the appropriate [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) (for example, `#!/bin/bash`). Otherwise the file will be intepreted as a binary and the hook will fail with the message *"exec format error"*.
+
 
 ## Available hooks
 
