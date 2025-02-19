@@ -9,7 +9,11 @@ doot bootstrap <repo> <dir> [--key /path/to/key]
 
 - `<repo>`: The URL of the repository to clone, admits the same formats as `git clone`. Additionally, if your dotfiles are hosted on GitHub, you can just use `<username>/<repo_name>`.
 
-  If your dotfiles repository is not public, you will have to set up the appropriate credentials to be able to clone it.
+> [!TIP]
+> If your dotfiles repository is not public, you will have to set up the appropriate credentials to be able to clone it. For example:
+> ```sh
+> yay -S github-cli firefox && gh auth login  # Choose "Login with web browser"
+> ```
 
 - `<dir>`: Local path for the dotfiles directory.
 
