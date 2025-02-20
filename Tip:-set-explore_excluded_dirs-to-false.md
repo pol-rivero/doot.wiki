@@ -1,4 +1,4 @@
-If your repository contains large directories that are excluded by `exclude_files` (for example, `node_modules` or `venv`), you can get a large performance boost by setting `explore_excluded_dirs = false` in the config.
+If your repository contains **large** directories that are excluded by `exclude_files` (for example, `node_modules` or `venv`), you can get a large performance boost by setting `explore_excluded_dirs = false` in the config.
 
 > [!WARNING]
 > When this setting is enabled, excluded directories (those that match a glob pattern in `exclude_files` but don't match any in `include_files`) will **not** be explored further. This means that all files and subdirectories inside it will **ALWAYS** be excluded, even if they would have matched a pattern in `include_files`.
