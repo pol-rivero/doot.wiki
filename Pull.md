@@ -9,4 +9,4 @@ doot pull
 ```
 
 > [!TIP]
-> Like all other `doot` commands, you can run it from anywhere in your system. It doesn't require being inside the dotfiles directory, as long as you use a standard location or you have set the `$DOOT_DIR` environment variable.
+> Like all other `doot` commands, you can run it from anywhere in your system. It doesn't require being inside the dotfiles directory, as long as you use a standard location (`~/.dotfiles`, `$XDG_DATA_HOME/dotfiles`) or you have set the `$DOOT_DIR` environment variable.
