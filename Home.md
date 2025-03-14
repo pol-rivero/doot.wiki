@@ -7,6 +7,8 @@ See [README](https://github.com/pol-rivero/doot/blob/main/README.md#usage).
 
 - [`doot bootstrap`: Automatically download and apply your dotfiles](https://github.com/pol-rivero/doot/wiki/Bootstrap)
 
+- [`doot pull`: Pull and apply changes from the remote](https://github.com/pol-rivero/doot/wiki/Pull)
+
 - [Hooks: Run custom scripts before and after the installation process](https://github.com/pol-rivero/doot/wiki/Hooks)
 
 ## Tips
