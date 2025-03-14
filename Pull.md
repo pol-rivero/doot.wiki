@@ -1,6 +1,6 @@
 If you have 2 or more machines sharing a dotfiles repository, a common usage pattern is to pull and apply the changes made on another computer by running:
 ```sh
-cd $DOOT_DIR && git pull && doot
+cd $DOOT_DIR && git pull && doot install
 ```
 
 You can accomplish the same thing by simply running:
