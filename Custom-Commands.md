@@ -20,4 +20,4 @@ doot --verbose my-cmd --foo bar
 ```
 
 The working directory (`$PWD`) of the script will be your dotfiles directory, regardless of where the `doot` command was run from.  
-If your command needs to receive relative paths as arguments, you will need to opt out of this behavior by restoring the old PWD. Simply run `cd $ORIGINAL_PWD` at the start of your script (or use your language's equivalent if it's not a shell script).
+If your command needs to receive relative paths as arguments, you will need to opt out of this behavior by restoring the old PWD. Simply run `cd "$ORIGINAL_PWD"` at the start of your script (or use your language's equivalent if it's not a shell script).
