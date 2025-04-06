@@ -11,6 +11,8 @@ See [README](https://github.com/pol-rivero/doot/blob/main/README.md#usage).
 
 - [Hooks: Run custom scripts before and after the installation process](https://github.com/pol-rivero/doot/wiki/Hooks)
 
+- [Need more control? Create your own custom commands](https://github.com/pol-rivero/doot/wiki/Custom-Commands)
+
 ## Tips
 - [Set `explore_excluded_dirs` to `false`](https://github.com/pol-rivero/doot/wiki/Tip:-set-explore_excluded_dirs-to-false)
 
