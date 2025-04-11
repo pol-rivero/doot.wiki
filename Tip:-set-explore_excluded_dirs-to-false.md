@@ -35,8 +35,8 @@ include_files = [ "some-dir/images/important.png" ]
 
 ---
 
-**If `explore_excluded_dirs` is so good, why does it default to `false`?**
+**If `explore_excluded_dirs` is so good, why does it default to `true`?**
 
 I expect that most users won't have large ignored directories in their dotfiles, and allowing `include_files` to match files inside excluded directories is certainly more intuitive (just look at the difference between the previous 2 configs).
 
-Still, the previous example is a bit contrived and I believe that in 99% of cases it's safe to just set `explore_excluded_dirs` to `true` and forget about it. I just wanted you to have read this text, so you can make a conscious decision while knowing the tradeoffs it implies.
+Still, the previous example is a bit contrived and I believe that in 99% of cases it's safe to just set `explore_excluded_dirs` to `false` and forget about it. I just wanted you to have read this text, so you can make a conscious decision while knowing the tradeoffs it implies.
