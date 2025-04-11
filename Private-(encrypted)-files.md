@@ -24,7 +24,8 @@ Please read [git-crypt documentation](https://www.agwa.name/projects/git-crypt/)
 1. Run `doot crypt export-key <output_file>` to output the decryption key to a file. Make sure to store it safely, you won't be able to unlock your private files if you lose it.
 
 1. Then, to encrypt a file or directory, just add `.doot-crypt` anywhere in its name before committing it. This extension will not be included in the created symlink. For example, `secrets.doot-crypt.json` will be applied as `secrets.json`.  
-You can also pass the `--crypt` flag to the `doot add` command to automatically append this extension when copying the file.
+You can also pass the `--crypt` flag to the `doot add` command to automatically append this extension when copying the file.  
+Adding `.doot-crypt` to the name of a directory will encrypt all files inside it.
 
 > [!TIP]
 > The `exclude_files`, `include_files` and `implicit_dot_ignore` configs refer to the **filename in the dotfiles directory**, not the name of the installed symlink. Therefore, you must also add the `.doot-crypt` extension in those rules, if needed.
@@ -48,7 +49,7 @@ Anyone who clones the repository will only have access to the non-private files.
 doot crypt unlock <key_file> # The key you exported when setting up the repository
 ```
 
-If at some time you want to undo this action, you can re-encrypt the files with `doot crypt lock`.
+If later you want to undo this action, you can re-encrypt the files with `doot crypt lock`.
 
 ## Advanced: using GPG keys
 
