@@ -11,7 +11,9 @@ Keep in mind that this only applies when the directory *itself* is ignored. For 
 
 **What if I want to skip *most* directories, but I need to include a specific file?**
 
-If you want to exclude all the files in `some-dir` except for `some-dir/images/important.png`, do the following:
+Suppose that you want to exclude all the files in `some-dir` except for `some-dir/images/important.png`.
+This situation is unusual and you should probably just move that file out of the ignored directory.
+However, if that is not an option, you can either keep `explore_excluded_dirs=true` *or* you can do the following:
 
 ```toml
 explore_excluded_dirs = false  #  :)
