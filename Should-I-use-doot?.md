@@ -55,7 +55,7 @@ Yes, you should definitely try `doot`. I was also daily driving RCM before writi
 
 These are the problems with RCM that pushed me to create `doot`:
 
-- It's slow. Updating my personal dotfiles repository with RCM (adding or removing 1 file and then running `rcup`) takes around 10 seconds, while `doot` does it incrementally in just 2 or 20 milliseconds [1]. 10 seconds doesn't seem like much time to wait, but I add and remove files from my dotfiles constantly, and waiting every time I do that gets old very quickly.
+- It's slow. Updating my personal dotfiles repository with RCM (adding or removing 1 file and then running `rcup`) takes around 10 seconds, while `doot` does it incrementally in just 2 milliseconds (20 milliseconds with a cold cache [1]). 10 seconds doesn't seem like much time to wait, but I add and remove files from my dotfiles constantly, and waiting every time I do that gets old very quickly.
 
 - RCM doesn't allow linking files/directories that start with a dot and are inside nested directories.
 
