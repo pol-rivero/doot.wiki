@@ -17,4 +17,4 @@ See [README](https://github.com/pol-rivero/doot/blob/main/README.md#usage).
 - [Set `explore_excluded_dirs` to `false`](https://github.com/pol-rivero/doot/wiki/Tip:-set-explore_excluded_dirs-to-false)
 
 ## Other
-- [Why make another dotfiles manager?](https://github.com/pol-rivero/doot/wiki/Why-make-another-dotfiles-manager%3F)
+- [Should I use doot?](https://github.com/pol-rivero/doot/wiki/Should-I-use-doot%3F)
