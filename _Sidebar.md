@@ -4,8 +4,6 @@
 
 #### [Getting Started](./Getting-Started)
 
-#### [Should I use `doot`?](./Should-I-use-doot%3F)
-
 #### [Commonly used commands](https://github.com/pol-rivero/doot/blob/main/README.md#usage)
 
 ## Advanced usage
@@ -24,4 +22,6 @@
 
 #### [Set `explore_excluded_dirs = false`](https://github.com/pol-rivero/doot/wiki/Tip:-set-explore_excluded_dirs-to-false)
 
+## Other
 
+#### [Should I use `doot`?](./Should-I-use-doot%3F)
