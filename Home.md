@@ -19,4 +19,4 @@
 - [Set `explore_excluded_dirs` to `false`](../wiki/Tip:-set-explore_excluded_dirs-to-false)
 
 ## Other
-- [Should I use doot?](../wiki/Should-I-use-doot%3F)
+- [Should I use `doot`?](../wiki/Should-I-use-doot%3F)
