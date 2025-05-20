@@ -8,6 +8,9 @@ If you use Linux or macOS, you will likely have a collection of configuration fi
 It is highly recommended to store these files in a Git repository (e.g., on GitHub) to keep track of changes, share them between different machines and have a backup in case of data loss. You could do this manually, but using a dotfiles manager will make your life much easier.
 
 `doot` has been designed to be extremely easy and fast to use, so I recommend giving it a try. Of course, my opinion is quite biased, so take it with a grain of salt and investigate other options as well.
+
+Check out the [Getting Started](../wiki/Getting-Started) guide for detailed information on how to set up `doot`.
+
 </details>
 
 <details>
