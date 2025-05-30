@@ -9,6 +9,9 @@ Custom commands are shell scripts (or any executable file) located inside `<dotf
 >[!Important]
 > Notice how the command files don't include any file extension.
 
+>[!Tip]
+> Make sure the command file has executable permissions set. You can do this by running `chmod +x <file>`.
+
 ## Passing arguments to your command
 
 The first non-flag argument passed to `doot` will be interpreted as the command name, and any arguments after it will be passed verbatim to your script. For example:
