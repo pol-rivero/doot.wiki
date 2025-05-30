@@ -8,7 +8,8 @@ A hook can abort the execution by returning a non-zero exit code. The other file
 > The working directory (`$PWD`) of the executed scripts will always be the dotfiles repository, regardless of where the `doot` command was executed from.
 
 > [!WARNING]
-> If your hooks are shell scripts, make sure to add the appropriate [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) (for example, `#!/bin/bash`). Otherwise the file will be intepreted as a binary and the hook will fail with the message *"exec format error"*.
+> If your hooks are shell scripts, make sure to add the appropriate [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) (for example, `#!/bin/bash`). Otherwise the file will be intepreted as a binary and the hook will fail with the message *"exec format error"*.  
+> Additionally, make sure the hook file has executable permissions set. You can do this by running `chmod +x <file>`.
 
 
 ## Available hooks
