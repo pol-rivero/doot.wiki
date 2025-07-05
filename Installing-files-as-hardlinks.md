@@ -1,29 +1,42 @@
-`doot` allows installing your dotfiles as either *symlinks* (default) or *hardlinks*.
+`doot` supports two installation modes for your dotfiles:
 
-I strongly recommend keeping the default behavior unless you have a specific problem that requires you to use hardlinks.
+- **Symlinks** (default)  
+- **Hardlinks**
 
-> [!IMPORTANT]
-> Please keep in mind that hardlink mode will only work in Linux and macOS (not Windows).
+> [!IMPORTANT]  
+> Hardlink mode works **only** on Linux and macOS. Windows is not supported.
+
 
 ## When to use hardlinks
 
-1. If your `target_dir` is outside your user's `$HOME` (for example, when using the `doot root` custom command to manage root files), some programs might have security protections that prevent them from following symlinks pointing at files inside your home.
+Enable hardlinks only if you encounter one of these issues:
 
-2. Some poorly coded programs might expect a given file to be a regular file instead of a symlink.
+1. If your `target_dir` lives outside your `$HOME` (for example, when using the `doot root` custom command to manage system files), some programs might have security protections that prevent them from following symlinks into your home directory.
 
-If you find yourself in any of the situations above, set `use_hardlinks = true` in your `config.toml` to install your dotfiles as hardlinks.
+2. A few (poorly coded) applications might expect a given file to be a regular file and may fail or misbehave when given a symlink.
+
+To switch to hardlink mode, add this line to your `<dotfiles dir>/doot/config.toml`:
+
+```toml
+use_hardlinks = true
+````
+
 
 ## Caveats
 
-### File owner and permissions
+### Shared metadata
 
-Since hardlinks are just directory entries pointing at the same inode, all the following fields are also the shared:
+Hardlinks point to the same inode, so these attributes are **shared** between the installed file and the file inside your dotfiles directory:
 
-- File permissions
+* File permissions
+* Owner / group IDs
+* Timestamps
 
-- Owner and group IDs **(!!)**
+Because of this, the installed files have the user who cloned/pulled the dotfiles repository as their owner.  
+If you run into permission errors, you can do one of the following:
 
-- Timestamps
+- Change ownership: `sudo chown <user>:<group> /path/to/file`
 
-This means that the file owner of the installed file will be the user who cloned/pulled the dotfiles repository. If you encounter permission errors, you should either use `chown` to change the file owner to match the expected user or `chmod` to give write permission to all users.
-You can use `doot`'s [custom hooks](https://github.com/pol-rivero/doot/wiki/Hooks) to run your command at install time.
+- Give write permissions to other users: `chmod u+w /path/to/file`
+
+You can automate these fixes by defining a [custom hook](https://github.com/pol-rivero/doot/wiki/Hooks) that runs after installation.
