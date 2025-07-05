@@ -15,6 +15,8 @@
 
 - [Need more control? Create your own custom commands](../wiki/Custom-Commands)
 
+- [Installing files as hardlinks](https://github.com/pol-rivero/doot/wiki/Installing-files-as-hardlinks)
+
 ## Tips
 - [Set `explore_excluded_dirs` to `false`](../wiki/Tip:-set-explore_excluded_dirs-to-false)
 
