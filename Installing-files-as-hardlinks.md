@@ -1,7 +1,7 @@
 `doot` supports two installation modes for your dotfiles:
 
-- **Symlinks** (default)  
-- **Hardlinks**
+- As **symlinks** (default)  
+- As **hardlinks**
 
 > [!IMPORTANT]  
 > Hardlink mode works **only** on Linux and macOS. Windows is not supported.
