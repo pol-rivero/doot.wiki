@@ -24,7 +24,7 @@ use_hardlinks = true
 
 ## Caveats
 
-### Shared metadata
+### 1. Shared metadata
 
 Hardlinks point to the same inode, so these attributes are **shared** between the installed file and the file inside your dotfiles directory:
 
@@ -40,3 +40,9 @@ If you run into permission errors, you can do one of the following:
 - Give write permissions to other users: `chmod u+w /path/to/file`
 
 You can automate these fixes by defining a [custom hook](https://github.com/pol-rivero/doot/wiki/Hooks) that runs after installation.
+
+### 2. `--full-clean` is even slower
+
+Checking if a file is a hardlink requires one extra syscall compared to a symlink, so the full directory scan that needs to be performed in `doot install --full-clean` and `doot clean --full-clean` will be even slower.
+
+Keep in mind that `--full-clean` should be used *only* if you created links manually or your dotfiles installation has somehow become corrupted.
