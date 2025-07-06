@@ -37,7 +37,7 @@ If you run into permission errors, you can do one of the following:
 
 - Change ownership: `sudo chown <user>:<group> /path/to/file`
 
-- Give write permissions to other users: `chmod u+w /path/to/file`
+- Give write permissions to other users: `chmod a+w /path/to/file`
 
 You can automate these fixes by defining a [custom hook](https://github.com/pol-rivero/doot/wiki/Hooks) that runs after installation.
 
