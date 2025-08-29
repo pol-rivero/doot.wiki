@@ -41,7 +41,13 @@ If you run into permission errors, you can do one of the following:
 
 You can automate these fixes by defining a [custom hook](https://github.com/pol-rivero/doot/wiki/Hooks) that runs after installation.
 
-### 2. `--full-clean` is even slower
+### 2. Won't work across filesystems
+
+If your dotfiles directory resides in a different filesystem than your `$HOME` / target directory, creating hardlinks is not possible.
+
+For example, if you use [Btrfs‍ subvolumes](https://btrfs.readthedocs.io/en/latest/Subvolumes.html), you will need to either 1) place the dotfiles directory in the same subvolume as the target directory, or 2) use symlinks.
+
+### 3. `--full-clean` is slower
 
 Checking if a file is a hardlink requires one extra syscall compared to a symlink, so the full directory scan that needs to be performed in `doot install --full-clean` and `doot clean --full-clean` will be even slower.
 
