@@ -59,9 +59,9 @@ Check out [this example dotfiles directory](https://github.com/pol-rivero/doot/t
 
 ### Step 5: Commit and push your changes
 
-Now that you have added some files, create a commit using your preferred Git client and push the changes to the remote (which is probably GitHub). I recommend making many small commits, and writing descriptive commit messages. Future you will thank you for this!
+Now that you have added some files, create a commit using your preferred Git client and push the changes to the remote (which is probably GitHub). I recommend making many small commits, and writing descriptive commit messages. *Future you* will thank you for this!
 
-Keep in mind that whenever you create rename or delete a file directly inside your dotfiles directory (this includes pulling changes from the remote), you will need to run `doot` (no arguments required) to update the symlinks in your home directory.
+Keep in mind that whenever you create, rename or delete a file directly inside your dotfiles directory (this includes pulling changes from the remote), you will need to run `doot` (no arguments required) to update the symlinks in your home directory.
 
 
 ### Step 6: (Optional) Explore advanced features
