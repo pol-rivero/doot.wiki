@@ -79,13 +79,11 @@ The final step of enlightenment is to realize that a dotfiles repository is not 
 Our goal is simple: to make our system as reproducible as possible (that is, minimize the amount of manual work needed to replicate our system on a new machine). Doing so will allow us to effortlessly recover from disasters or switch between systems.
 
 If that sounds *extremely* appealing to you, to the point where you want your entire system to be reproducible, then you may want to consider [NixOS](https://nixos.org/). Keep in mind, though, that it will take a lot of time and effort.  
-I, personally, prefer a simpler approach that gives me 90% of the benefits of NixOS with only a fraction of the effort. I'm doing this in 3 ways:
-
-1. Use [`metapac`](https://github.com/ripytide/metapac) to track all my installed packages. This is a tool that keeps track of which packages are installed and stores them in a config file, which can then be used to install the same packages on a new system. This config file is, of course, checked into the dotfiles repository.
-
-1. Use a custom script to keep track of enabled systemd units (services, timers, sockets...).
+I, personally, prefer a simpler approach that gives me 90% of the benefits of NixOS with only a fraction of the effort. I'm doing this in 2 ways:
 
 1. Use `doot` to store the *root* config files of my system (`/etc/hosts`, `/etc/systemd/system.conf`, etc.) in my dotfiles repository. See [this example](https://github.com/pol-rivero/doot/wiki/Custom-Commands#example-2-root) for more details. The [sample directory](https://github.com/pol-rivero/doot/tree/main/example) also contains a `root-dotfiles` directory showing how to do this.
+
+1. Use [`pkgstate`](https://github.com/pol-rivero/pkgstate) to track my installed packages, user groups, and the state (enabled/disabled) of systemd units (services, timers, sockets...). This is a tool that stores the state of my system inside `~/.config/packages` and provides a command that automatically makes any system match that state (by installing/removing packages, enabling/disabling systemd units, etc.). The config files inside `~/.config/packages` are, of course, checked into my dotfiles repository.
 
 By doing this, the only files that are not backed up in my dotfiles repository are:
 
