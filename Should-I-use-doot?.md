@@ -38,7 +38,7 @@ Additionally, by using a dedicated dotfiles manager such as `doot`, you will get
 <details>
 <summary><b>YADM or Chezmoi</b></summary>
 
-Both of these projects are very mature and are a solid option for managing your dotfiles. The main problem I have with them is that they install dotfiles as *files* instead of *links*, which forces you to use their CLI commands instead of a generic Git client.
+Both of these projects are very mature and are a solid option for managing your dotfiles. The main problem I have with them is that they install dotfiles as *regular files* instead of *links*, which forces you to use their CLI commands instead of a generic Git client.
 
 If you are already happy with either of them and enjoy using the terminal to manage changes, **you probably don't need to use `doot`**.  
 However, I still recommend giving this project a try if any of these is true:
