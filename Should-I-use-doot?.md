@@ -62,7 +62,7 @@ These are the problems with RCM that pushed me to create `doot`:
 
 - RCM doesn't allow linking files/directories that start with a dot and are inside nested directories.
 
-- It doesn't clean up stale/dead symlinks when a filed is moved/renamed/deleted in the dotfiles repository.
+- It doesn't clean up stale/broken symlinks when a filed is moved/renamed/deleted in the dotfiles repository.
 
 - It has some small bugs where it gets confused if the path contains spaces.
 
