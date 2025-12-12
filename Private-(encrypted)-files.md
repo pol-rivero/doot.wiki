@@ -10,7 +10,8 @@ The `doot crypt` functionality relies on [git-crypt](https://www.agwa.name/proje
 - Of course, once you unlock the repository, your dotfiles are stored locally in plaintext (files are only encrypted when pushing to the remote). If your machine has multiple users, make sure to apply file permissions accordingly.
 - For very small encrypted files (< 25 bytes), sometimes `git diff` doesn't show changes properly.
 
-If your dotfiles repository contains the file `passwords/github.txt`, anyone with read access will know: 1. that you have a GitHub account and 2. the length of that password. You should **never** store passwords on your public dotfiles, even if they are encrypted. If your scripts need to use a password, consider reading it from an external file, and store that file in a password manager.
+For example, if your dotfiles repository contains a file named `passwords/github.txt`, anyone with read access will know: 1. that you have a GitHub account and 2. the length of that password (though that can be mitigated with padding).  
+You should **never** store passwords on your public dotfiles, even if they are encrypted. If your scripts need to use a password, consider reading it from an external file, and store that file in a password manager.
 
 Please read [git-crypt documentation](https://www.agwa.name/projects/git-crypt/) and make sure that your private files contain `.doot-crypt` in the filename before committing them. I am in no way responsible for any damages that may occur due to the use of this tool.
 
