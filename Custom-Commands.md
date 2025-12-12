@@ -10,7 +10,7 @@ Custom commands are shell scripts (or any executable file) located inside `<dotf
 > Notice how the command files don't include any file extension.
 
 >[!Tip]
-> Make sure the command file has executable permissions set. You can do this by running `chmod +x <file>`.
+> Make sure the command file is executable. You can do this by running `chmod +x <file>`.
 
 ## Passing arguments to your command
 
@@ -42,7 +42,7 @@ Now, you can manage your dotfiles repository by running commands like `doot git 
 ### Example 2: `root`
 
 `doot` is not just good for managing your home dotfiles, it can also handle root config files, such as `/etc/hosts` or systemd files.  
-Suppose that, inside your dotfiles directory, you have created a directory called `ROOT` which is itself a dotfiles directory with `target_dir = "/"`. Create the following file to your **outer** (non-root) dotfiles directory:
+Suppose that, inside your dotfiles directory, you have created a directory called `ROOT` which is itself a dotfiles directory with `target_dir = "/"`. Create the following file in your **outer** (non-root) dotfiles directory:
 `<dotfiles dir>/doot/commands/root`
 ```sh
 #!/bin/bash
