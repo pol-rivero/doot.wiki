@@ -51,4 +51,4 @@ For example, if you use [Btrfs‍ subvolumes](https://btrfs.readthedocs.io/en/la
 
 Checking if a file is a hardlink requires one extra syscall compared to a symlink, so the full directory scan that needs to be performed in `doot install --full-clean` and `doot clean --full-clean` will be even slower.
 
-Keep in mind that `--full-clean` should be used *only* if you created links manually or your dotfiles installation has somehow become corrupted.
+Keep in mind that you should **not** use `--full-clean` unless your dotfiles installation has somehow become corrupted.
